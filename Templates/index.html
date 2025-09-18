@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RTA Accident Severity Prediction</title>
+</head>
+<body>
+    <h1>Accident Severity Prediction</h1>
+    <form action="/predict" method="post">
+        <label>Age Band of Driver:</label>
+        <input type="text" name="Age_band_of_driver" required><br><br>
+
+        <label>Sex of Driver:</label>
+        <input type="text" name="Sex_of_driver" required><br><br>
+
+        <label>Educational Level:</label>
+        <input type="text" name="Educational_level" required><br><br>
+
+        <label>Vehicle Driver Relation:</label>
+        <input type="text" name="Vehicle_driver_relation" required><br><br>
+
+        <label>Driving Experience:</label>
+        <input type="text" name="Driving_experience" required><br><br>
+
+        <label>Type of Vehicle:</label>
+        <input type="text" name="Type_of_vehicle" required><br><br>
+
+        <label>Owner of Vehicle:</label>
+        <input type="text" name="Owner_of_vehicle" required><br><br>
+
+        <label>Service Year:</label>
+        <input type="number" name="Service_year" step="0.1" required><br><br>
+
+        <label>Number of Vehicles Involved:</label>
+        <input type="number" name="Number_of_vehicles_involved" required><br><br>
+
+        <label>Number of Casualties:</label>
+        <input type="number" name="Number_of_casualties" required><br><br>
+
+        <label>Time of Day:</label>
+        <input type="text" name="Time_of_day" required><br><br>
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>
